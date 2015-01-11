@@ -6,3 +6,4 @@ However, once you've forked, it is easy to "fall behind" the upstream repo.  Tha
 
 Note: This procedure works as of 1/10/15.  Github has changed their web interface many times in the past, and may continue to do so in the future.  If your web interface does not match the one shown here, please leave a comment so that these instructions can be updated.
 
+![Step 1](https://www.evernote.com/l/ADqHGG71SgZEx70KqdJGK6JLA5JpUldrXb0)
