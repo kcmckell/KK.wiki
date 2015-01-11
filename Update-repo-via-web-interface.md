@@ -20,3 +20,4 @@ In the following images, pink text indicates general notes while green text indi
 
 ![Create pull request title page](https://www.evernote.com/shard/s58/sh/832d623a-b1ea-4471-8f11-652fb0fae4d7/936c7a3a03615ea5/res/fb8910b3-cba3-4e0a-bc53-18954661102d/skitch.png?resizeSmall&width=832)
 
+![Merge pull request](https://www.evernote.com/shard/s58/sh/1ca6b103-6539-4ec7-9bc8-4b721d335d78/340674fab1ecb05c/res/2dca2f55-5177-4af7-9cd0-381a29a6f745/skitch.png?resizeSmall&width=832)
